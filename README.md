@@ -57,21 +57,16 @@ python main.py
 Follow the on-screen terminal menu
 
 🔐 Security Notes
-Passwords are never stored in plain text
-
-Secure hashing is used for authentication
-
-Input validation is applied to reduce invalid or malicious data
+1. Passwords are never stored in plain text
+2. Secure hashing is used for authentication
+3. Input validation is applied to reduce invalid or malicious data
 
 📊 Anomaly Detection
 The application includes a basic anomaly detection module that identifies unusually high expenses using simple statistical techniques (e.g., thresholds or Z-score–based logic).
 This demonstrates the application of introductory machine learning concepts.
 
 🚀 Future Improvements
-Add report export (CSV / PDF)
-
-Add GUI or web interface
-
-Improve anomaly detection with advanced ML models
-
-Multi-user role management
+1. Add report export (CSV / PDF)
+2. Add GUI or web interface
+3. Improve anomaly detection with advanced ML models
+4. Multi-user role management
